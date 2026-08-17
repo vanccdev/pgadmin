@@ -2,7 +2,7 @@ version: "3.9"
 
 services:
   pgadmin:
-    image: dpage/pgadmin4:9.9       # última versión estable
+    image: dpage/pgadmin4:9.17       # última versión estable
     container_name: pgadmin
     restart: always
     environment:
